@@ -11,4 +11,4 @@ Am Projekt Arbeiten
 
 ## Projektidee 
 
-Wie hat sich die Kindersterblichkeitsrate in den ausgwählten Ländern im verlaufe der Zeit verändert?
+Wie hat sich die Kindersterblichkeitsrate in den ausgwählten Gebieten zwischen 1990 bis 2024 verändert?
